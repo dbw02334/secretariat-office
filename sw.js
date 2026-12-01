@@ -42,7 +42,7 @@
    v54: v8.0 — 🔒 보안 개편 · 실명·지역·예시 익명화 · robots.txt+noindex · 피드 비밀 토큰 · 선택적 앱 PIN 잠금
         (app.js 8.0.0, styles.css 8.0.0)
    (index/styles/app 을 고치면 이 파일도 한 줄 바꿔 캐시를 새로 받게 합니다) */
-const CACHE = 'secretariat-v54';
+const CACHE = 'secretariat-v55';
 const SPRITES = [
   './assets/sprites/plan.png', './assets/sprites/care.png', './assets/sprites/money.png',
   './assets/sprites/travel.png', './assets/sprites/earn.png', './assets/sprites/logi.png',
