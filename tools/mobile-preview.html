@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>모바일 미리보기 — 합동 비서실</title>
+<style>
+  html, body { margin: 0; background: #efe6da; font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  .wrap { display: flex; gap: 24px; padding: 24px; align-items: flex-start; }
+  .phone {
+    width: 390px; height: 844px; border-radius: 34px; padding: 8px;
+    background: #2a2521; box-shadow: 0 18px 40px rgba(80, 60, 40, .28);
+  }
+  .phone iframe { width: 100%; height: 100%; border: 0; border-radius: 27px; background: #FDF8F2; }
+  .cap { color: #6b5949; font-size: 13px; padding-top: 8px; }
+  .cap b { display: block; font-size: 15px; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+  <!-- 개발용: iPhone 크기(기본 390×844, ?w=360 으로 폭 변경, ?page=care 로 육아 앱)로 앱을 띄워 모바일 화면을 확인합니다. -->
+  <div class="wrap">
+    <div class="phone"><iframe id="appFrame" src="../index.html?preview=mobile" title="모바일 미리보기"></iframe></div>
+    <p class="cap"><b>모바일 미리보기</b>390×844 · iPhone 14 크기</p>
+  </div>
+  <script>
+    (function () {
+      const qs = new URLSearchParams(location.search);
+      const width = Math.max(320, Math.min(480, Number(qs.get('w')) || 390));
+      const page = qs.get('page') === 'care' ? 'care.html' : 'index.html';
+      // QA 용: ?feed=<피드 JSON 주소> 를 넘기면 앱이 그 주소에서 값을 받아 온다 (기본은 붙이지 않음)
+      const feed = qs.get('feed') || '';
+      const height = Math.round(width * 844 / 390);
+      const phone = document.querySelector('.phone');
+      phone.style.width = width + 'px';
+      phone.style.height = height + 'px';
+      document.querySelector('.cap').innerHTML = '<b>모바일 미리보기</b>' + width + '×' + height + ' · ' + page + ' · 가로 넘침 확인';
+      // QA 때 늘 방금 올린 app.js·styles.css 를 보도록 주소에 시각을 붙인다 (브라우저 캐시 회피)
+      const frame = document.getElementById('appFrame');
+      if (frame) frame.src = '../' + page + '?preview=mobile&t=' + Date.now() + (feed ? '&feed=' + encodeURIComponent(feed) : '');
+    })();
+  </script>
+</body>
+</html>

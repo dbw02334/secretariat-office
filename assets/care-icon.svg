@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="첫째 아이 · 둘째 아이 육아 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF7EE"/>
+      <stop offset="1" stop-color="#F8DCC8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="180" height="180" rx="40" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="177" height="177" rx="38.5" fill="none" stroke="#EBCBB4" stroke-width="3"/>
+  <path d="M90 34c6 0 11 5 11 11s-5 11-11 11-11-5-11-11 5-11 11-11z" fill="#EFC5A9"/>
+  <circle cx="90" cy="104" r="52" fill="#FFEEDF" stroke="#EFC5A9" stroke-width="3"/>
+  <ellipse cx="71" cy="98" rx="5.6" ry="6.6" fill="#6B4A34"/>
+  <ellipse cx="109" cy="98" rx="5.6" ry="6.6" fill="#6B4A34"/>
+  <circle cx="59" cy="114" r="8" fill="#F9C6C6" opacity="0.75"/>
+  <circle cx="121" cy="114" r="8" fill="#F9C6C6" opacity="0.75"/>
+  <path d="M74 116c4 6 10 9 16 9s12-3 16-9" fill="none" stroke="#6B4A34" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

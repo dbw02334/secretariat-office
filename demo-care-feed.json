@@ -1,0 +1,279 @@
+{
+  "version": 7,
+  "updatedAt": "2026-11-30T20:00:00+09:00",
+  "yesterdaySummary": [
+    {
+      "icon": "🥣",
+      "text": "첫째 아이 이유식 3끼 · 분유 4회 기록",
+      "tone": "peach"
+    }
+  ],
+  "kpis": {
+    "care": [
+      {
+        "icon": "🥣",
+        "label": "오늘 기록",
+        "value": "오늘 18시 24분",
+        "note": "오늘 이유식 150g · 분유 0ml",
+        "tone": "peach",
+        "popup": "care_feeding"
+      },
+      {
+        "icon": "😴",
+        "label": "아기 수면",
+        "value": "총 0시간 0분",
+        "note": "눌러서 수면 기록하기",
+        "tone": "lav",
+        "popup": "care_sleep"
+      },
+      {
+        "icon": "📏",
+        "label": "첫째 아이 성장",
+        "value": "300일",
+        "note": "9.0kg · 74cm",
+        "tone": "mint",
+        "popup": "care_growth"
+      },
+      {
+        "icon": "🍼",
+        "label": "둘째 아이",
+        "value": "20주 0일",
+        "note": "D-140 · 예정 27.04.20",
+        "tone": "pink",
+        "popup": "care_dubok"
+      }
+    ]
+  },
+  "careDetails": {
+    "updatedAt": "2026-11-30 20:00 기준",
+    "lastRecordDate": "11/30",
+    "lastFeedAt": "2026-11-30T18:24:00+09:00",
+    "lastFeedMealG": 150,
+    "lastFeedMilkMl": 0,
+    "lastFeedLabel": "오늘 이유식 150g · 분유 0ml",
+    "targetBabyFoodG": 540,
+    "targetFormulaMl": 480,
+    "recommended": {
+      "mealG": 450,
+      "milkMl": 560
+    },
+    "dailyFeeding": [
+      {
+        "date": "11/30",
+        "dow": "월",
+        "morning": "150g (소고기·시금치·무)",
+        "lunch": "150g (콜리플라워·버섯)",
+        "dinner": "150g (닭안심·애호박)",
+        "mealTotalG": 450,
+        "milkMl": 0,
+        "milkCount": 0
+      },
+      {
+        "date": "11/29",
+        "dow": "일",
+        "morning": "150g (소고기·브로콜리)",
+        "lunch": "150g (대구·감자)",
+        "dinner": "140g (닭고기·당근)",
+        "mealTotalG": 440,
+        "milkMl": 280,
+        "milkCount": 1
+      },
+      {
+        "date": "11/28",
+        "dow": "토",
+        "morning": "150g (버섯·두부)",
+        "lunch": "150g (소고기·양배추)",
+        "dinner": "150g (연어·애호박)",
+        "mealTotalG": 450,
+        "milkMl": 280,
+        "milkCount": 1
+      },
+      {
+        "date": "11/27",
+        "dow": "금",
+        "morning": "150g (닭고기·시금치)",
+        "lunch": "150g (소고기·감자)",
+        "dinner": "150g (버섯·브로콜리)",
+        "mealTotalG": 450,
+        "milkMl": 560,
+        "milkCount": 2
+      },
+      {
+        "date": "11/26",
+        "dow": "목",
+        "morning": "150g (대구·무)",
+        "lunch": "150g (소고기·애호박)",
+        "dinner": "150g (닭고기·양배추)",
+        "mealTotalG": 450,
+        "milkMl": 280,
+        "milkCount": 1
+      },
+      {
+        "date": "11/25",
+        "dow": "수",
+        "morning": "140g (버섯·감자)",
+        "lunch": "150g (소고기·브로콜리)",
+        "dinner": "150g (연어·시금치)",
+        "mealTotalG": 440,
+        "milkMl": 560,
+        "milkCount": 2
+      },
+      {
+        "date": "11/24",
+        "dow": "화",
+        "morning": "150g (닭고기·당근)",
+        "lunch": "150g (소고기·두부)",
+        "dinner": "150g (버섯·애호박)",
+        "mealTotalG": 450,
+        "milkMl": 280,
+        "milkCount": 1
+      }
+    ],
+    "prepSchedule": [
+      {
+        "item": "이유식 밥",
+        "cycle": "10일 주기",
+        "nextDate": "2026-12-03 (목)",
+        "dDay": "D-3",
+        "note": "10일치 소분 냉동"
+      },
+      {
+        "item": "이유식 반찬",
+        "cycle": "15일 주기",
+        "nextDate": "2026-12-06 (일)",
+        "dDay": "D-6",
+        "note": "단백질 4종 돌아가며"
+      }
+    ],
+    "growth": {
+      "daysOld": 315,
+      "ageLabel": "생후 300일 · 10개월",
+      "weight": "9.0kg (50백분위)",
+      "height": "74cm (55백분위)",
+      "meds": "비타민D 1일 1회",
+      "tips": "잡고 서기 연습 · 손가락 음식 늘려 보기"
+    },
+    "dubok": {
+      "baseDate": "2026-11-30",
+      "baseWeeks": 20,
+      "baseDays": 0,
+      "dueDate": "2027-04-20"
+    },
+    "upcomingCareEvents": [
+      {
+        "id": "demo1",
+        "date": "2026-12-02",
+        "time": "09:00",
+        "target": "둘째 아이",
+        "title": "산전 검진",
+        "place": "산부인과",
+        "note": "오전 9시"
+      },
+      {
+        "id": "demo2",
+        "date": "2026-12-01",
+        "target": "공통",
+        "title": "첫째 아이 예방접종 준비(보건소 문의)"
+      }
+    ]
+  },
+  "careSharedState": {
+    "version": 1,
+    "updatedAt": 1764600000000,
+    "savedAt": "2026-11-30T11:00:00.000Z",
+    "prepOverrides": {
+      "이유식 반찬": {
+        "doneAt": "2026-11-29",
+        "cycleDays": 15,
+        "savedAt": "2026-11-30T09:00:00.000Z"
+      }
+    },
+    "dubokState": {
+      "items": [
+        {
+          "id": "d0",
+          "label": "엽산·철분·비타민D 챙기기",
+          "done": true
+        },
+        {
+          "id": "d1",
+          "label": "젠더리빌 케이크 주문·픽업",
+          "done": false
+        },
+        {
+          "id": "d2",
+          "label": "첫째 아이 물려쓸 용품 분류 (유모차·침대·옷)",
+          "done": false
+        },
+        {
+          "id": "d3",
+          "label": "신생아용 새로 살 것 정리 (젖병·속싸개·기저귀)",
+          "done": false
+        },
+        {
+          "id": "d4",
+          "label": "조리원·산후도우미 예약 확인",
+          "done": true
+        },
+        {
+          "id": "d5",
+          "label": "출산 가방 미리 싸기",
+          "done": false
+        },
+        {
+          "id": "u1",
+          "label": "샘플 · 상대 폰에서 추가한 항목",
+          "done": true
+        }
+      ],
+      "checkups": {
+        "2차 기형아 검사": "2026-11-28"
+      },
+      "next": {
+        "name": "정밀 초음파",
+        "date": "2026-12-18",
+        "memo": "오전 10시 · 금식 없음"
+      },
+      "sleep": {
+        "activeStart": "",
+        "sessions": [
+          {
+            "id": "s1",
+            "start": "2026-11-30T00:20:00.000Z",
+            "end": "2026-11-30T01:35:00.000Z"
+          },
+          {
+            "id": "s2",
+            "start": "2026-11-30T03:40:00.000Z",
+            "end": "2026-11-30T05:10:00.000Z"
+          }
+        ]
+      }
+    }
+  },
+  "reports": [
+    {
+      "cat": "care",
+      "agent": "care",
+      "title": "첫째 아이 생후 300일 · 이유식 주간 정리",
+      "at": "2026-11-30T08:10:00+09:00",
+      "tag": "육아",
+      "summary": [
+        "이유식 하루 450g · 분유 0~560ml",
+        "단백질 네 가지를 골고루"
+      ],
+      "metrics": [
+        {
+          "label": "이유식",
+          "value": "450g"
+        },
+        {
+          "label": "분유",
+          "value": "0ml"
+        }
+      ],
+      "body": "이번 주는 소고기·닭고기·생선·버섯을 하루 한 끼씩 돌아가며 먹었어요."
+    }
+  ],
+  "_note": "육아 앱(care.html) 연습용 가상 피드 — careSharedState(부부 공유 값) 모양 확인용"
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="합동 비서실">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6EA"/>
+      <stop offset="1" stop-color="#F7E6D6"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6C9C4"/>
+      <stop offset="1" stop-color="#E9A79E"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F6E7D6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <circle cx="120" cy="112" r="34" fill="#FBE3BE" opacity="0.85"/>
+  <ellipse cx="410" cy="128" rx="40" ry="22" fill="#FFFFFF" opacity="0.75"/>
+  <ellipse cx="376" cy="120" rx="26" ry="18" fill="#FFFFFF" opacity="0.75"/>
+
+  <!-- 집 -->
+  <path d="M256 132 L392 240 L120 240 Z" fill="url(#roof)"/>
+  <path d="M256 132 L392 240 L120 240 Z" fill="none" stroke="#D99089" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="148" y="240" width="216" height="164" rx="26" fill="url(#wall)" stroke="#E2C7AC" stroke-width="6"/>
+  <rect x="216" y="300" width="80" height="104" rx="40" fill="#F8D9C9" stroke="#E5B69E" stroke-width="5"/>
+  <circle cx="278" cy="356" r="6" fill="#D89F84"/>
+
+  <!-- 토끼 얼굴 -->
+  <g transform="translate(256 196)">
+    <ellipse cx="-28" cy="-34" rx="12" ry="26" fill="#FDF3F2" stroke="#D9C4B8" stroke-width="5"/>
+    <ellipse cx="28" cy="-34" rx="12" ry="26" fill="#FDF3F2" stroke="#D9C4B8" stroke-width="5"/>
+    <ellipse cx="-28" cy="-32" rx="5" ry="15" fill="#F6C6CB"/>
+    <ellipse cx="28" cy="-32" rx="5" ry="15" fill="#F6C6CB"/>
+    <circle cx="0" cy="0" r="46" fill="#FDF3F2" stroke="#D9C4B8" stroke-width="5"/>
+    <circle cx="-16" cy="-6" r="6" fill="#5A4B42"/>
+    <circle cx="16" cy="-6" r="6" fill="#5A4B42"/>
+    <circle cx="-14" cy="-8" r="2" fill="#FFFFFF"/>
+    <circle cx="18" cy="-8" r="2" fill="#FFFFFF"/>
+    <circle cx="-28" cy="10" r="8" fill="#F5A8A8" opacity="0.55"/>
+    <circle cx="28" cy="10" r="8" fill="#F5A8A8" opacity="0.55"/>
+    <path d="M-8 12 Q0 20 8 12" fill="none" stroke="#9A7A68" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 작은 동료들 -->
+  <circle cx="112" cy="384" r="26" fill="#FCEBAE" stroke="#E3C369" stroke-width="4"/>
+  <circle cx="104" cy="380" r="3.6" fill="#5A4B42"/>
+  <circle cx="120" cy="380" r="3.6" fill="#5A4B42"/>
+  <path d="M110 390 Q112 393 114 390" fill="none" stroke="#C9A24E" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="400" cy="384" r="26" fill="#E9E2F4" stroke="#B7A8D6" stroke-width="4"/>
+  <circle cx="392" cy="380" r="3.6" fill="#5A4B42"/>
+  <circle cx="408" cy="380" r="3.6" fill="#5A4B42"/>
+  <path d="M398 390 Q400 393 402 390" fill="none" stroke="#9A8ABF" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="150" y="430" width="212" height="20" rx="10" fill="#EFDCC4" opacity="0.9"/>
+</svg>
