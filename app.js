@@ -2586,7 +2586,9 @@
 
   /* ---- v7.6 — 🏥 영유아 건강검진 (국민건강보험공단 1~8차)
      검진 시기는 생년월일에서 계산한다 — 날짜를 상수로 두지 않아 해가 바뀌어도 그대로 맞는다.
-     오늘 날짜로 지난 차수는 자동으로 '기간 지남'. (샘플 생년월일은 일반 예시값) */
+     생년월일은 **피드의 `careDetails.growth.daysOld`**(기준일의 생후 일수)에서 거꾸로 계산한다.
+     그래야 코드에는 개인 생년월일이 남지 않고, 배너 숫자·검진 시기도 실제 아이 기준으로 맞는다.
+     피드에 값이 없을 때만 아래 예시값(일반 placeholder)을 쓴다. */
   const BABY1_BIRTH = '2025-11-01';
   const BABY1_PAD = (n) => String(n).padStart(2, '0');
   function baby1Add(ymd, months, days) {
@@ -2605,20 +2607,35 @@
     { n: 7, when: '54~60개월', fromM: 54, fromD: 0, toM: 60, toD: -1 },
     { n: 8, when: '66~71개월', fromM: 66, fromD: 0, toM: 71, toD: -1 }
   ];
-  const BABY1_CHECKUPS = BABY1_CHECKUP_TERMS.map((t) => ({
-    n: t.n,
-    when: t.when,
-    from: baby1Add(BABY1_BIRTH, t.fromM, t.fromD),
-    to: baby1Add(BABY1_BIRTH, t.toM, t.toD)
-  }));
+
+  // 생년월일 — 피드의 생후 일수(daysOld)를 피드 기준일에서 거꾸로 세어 구한다
+  function baby1BirthYmd() {
+    const g = board.care && board.care.growth;
+    const days = g ? Number(g.daysOld) : NaN;
+    if (!Number.isFinite(days) || days <= 0 || days > 3650) return BABY1_BIRTH;
+    const stamp = feedStampInfo(board.care && board.care.asOf);
+    const refNo = dubokDayNo(stamp ? stamp.ymd : dubokTodayYmd());
+    if (!Number.isFinite(refNo)) return BABY1_BIRTH;
+    return dubokYmdFromNo(refNo - Math.round(days));
+  }
+
+  function baby1Checkups(birth) {
+    const base = birth || BABY1_BIRTH;
+    return BABY1_CHECKUP_TERMS.map((t) => ({
+      n: t.n,
+      when: t.when,
+      from: baby1Add(base, t.fromM, t.fromD),
+      to: baby1Add(base, t.toM, t.toD)
+    }));
+  }
 
   function baby1YmdShort(ymd) {
     return String(ymd || '').slice(2).replace(/-/g, '.');
   }
 
-  // 생후 일수 (2025-11-01 = 0일)
+  // 생후 일수 (생년월일 = 0일)
   function baby1DaysOld(ymd) {
-    const base = dubokDayNo(BABY1_BIRTH);
+    const base = dubokDayNo(baby1BirthYmd());
     const day = dubokDayNo(ymd || dubokTodayYmd());
     return Number.isFinite(base) && Number.isFinite(day) ? day - base : 0;
   }
@@ -2635,7 +2652,7 @@
 
   function baby1CheckupInfo(ymd) {
     const today = dubokDayNo(ymd || dubokTodayYmd());
-    const list = BABY1_CHECKUPS.map((c) => {
+    const list = baby1Checkups(baby1BirthYmd()).map((c) => {
       const from = dubokDayNo(c.from);
       const to = dubokDayNo(c.to);
       const status = today > to ? 'past' : (today >= from ? 'now' : 'next');
@@ -2676,7 +2693,7 @@
           <span class="cg-chk-now${ck.current ? ' is-now' : ''}">${escapeHtml(head)}</span>
         </div>
         <ul class="dubok-chk-list">${rows}</ul>
-        <p class="cg-tip">생년월일(${BABY1_BIRTH.replace(/-/g, '.')}) 기준 국민건강보험공단 1~8차 시기예요. 지난 차수는 날짜가 지나면 자동으로 표시가 바뀌고, 검진일은 병원 예약이 정해지면 알려 주세요.</p>
+        <p class="cg-tip">생년월일(${baby1BirthYmd().replace(/-/g, '.')}) 기준 국민건강보험공단 1~8차 시기예요. 지난 차수는 날짜가 지나면 자동으로 표시가 바뀌고, 검진일은 병원 예약이 정해지면 알려 주세요.</p>
       </section>`;
   }
 
