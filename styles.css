@@ -3777,6 +3777,7 @@ body.is-care-only #btnSettings { display: none; }
 body.is-pin-locked { overflow: hidden; }
 body.is-pin-locked .app { filter: blur(9px); pointer-events: none; user-select: none; }
 
+.pin-lock[hidden] { display: none; }
 .pin-lock {
   position: fixed; inset: 0; z-index: 9000;
   display: flex; align-items: center; justify-content: center;
